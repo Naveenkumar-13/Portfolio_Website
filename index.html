@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naveen Kumar | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg,#0f172a,#020617); color: #e2e8f0; }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #1e293b, #0ea5e9);
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #22c55e;
+    }
+
+    header h1 { font-size: 2.5rem; color:#fff; }
+    header p { color: #e0f2fe; margin-top: 10px; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background: #020617;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    nav a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover { color: #22c55e; }
+
+    section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+      border-left: 5px solid #22c55e;
+      padding-left: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: linear-gradient(145deg,#1e293b,#0f172a);
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+      background: linear-gradient(145deg,#334155,#1e293b);
+      border: 1px solid #38bdf8;
+    }
+
+    .card h3 { color:#22c55e; margin-bottom:10px; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color:#94a3b8;
+    }
+
+    a.btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: linear-gradient(135deg,#22c55e,#16a34a);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition:0.3s;
+    }
+
+    a.btn:hover { transform: scale(1.05); }
+
+    a.link {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    a.link:hover { color:#22c55e; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="profile.jpg" alt="Naveen Photo">
+  <h1>Naveen Kumar Paluru</h1>
+  <p>Java Developer | Full Stack Developer | Fresher</p>
+  <a href="Naveenkumar_Paluru_Resume.pdf" download class="btn">Download Resume</a>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#internship">Internship</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate Java and Full Stack Developer with strong knowledge in web technologies and databases. I have developed multiple real-world applications and completed internships in software development.</p>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="grid">
+    <div class="card">Core Java</div>
+    <div class="card">Advanced Java (JDBC, Hibernate)</div>
+    <div class="card">Spring Boot (Basics)</div>
+    <div class="card">Python Fundamentals</div>
+    <div class="card">HTML5</div>
+    <div class="card">CSS3</div>
+    <div class="card">JavaScript</div>
+    <div class="card">MySQL</div>
+    <div class="card">SQL Queries</div>
+    <div class="card">MS Word</div>
+    <div class="card">MS Excel</div>
+  </div>
+
+  <h2 style="margin-top:30px;">Soft Skills</h2>
+  <div class="grid">
+    <div class="card">Communication</div>
+    <div class="card">Teamwork</div>
+    <div class="card">Problem Solving</div>
+    <div class="card">Time Management</div>
+    <div class="card">Adaptability</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>UPI Fraud Detection usind Deep Learning - Team Led</h3>
+      <p>Developed a deep learning-based system to detect fraudulent UPI transactions using neural networks CNN.</p>
+      <p>Improves financial security by analyzing transaction patterns and identifying anomalies in real-time.</p>
+    </div>
+
+    <div class="card">
+      <h3>E-Commerce Application</h3>
+      <p>Built a full-stack e-commerce platform with product listing, cart, and order management features.</p>
+      <p>Implemented backend logic using Java and database integration with MySQL for efficient data handling.</p>
+    </div>
+
+    <div class="card">
+      <h3>Student Management System</h3>
+      <p>Designed a Java-based application to manage student records including add, update, delete, and view operations.</p>
+      <p>Used JDBC and MySQL to store and retrieve data with proper validation and structured queries.</p>
+    </div>
+
+    <div class="card">
+      <h3>Java Quiz Application</h3>
+      <p>Developed an interactive quiz application with multiple-choice questions and score tracking.</p>
+      <p>Implemented using Java concepts like arrays, loops, and condition handling for dynamic question flow.</p>
+    </div>
+
+    <div class="card">
+      <h3>To-Do List</h3>
+      <p>Created a task management web application to add, update, and delete daily tasks.</p>
+      <p>Used HTML, CSS, and JavaScript to build a responsive UI with local storage functionality.</p>
+    </div>
+
+    <div class="card">
+      <h3>Random Joke Generator</h3>
+      <p>Developed a web application that fetches jokes dynamically using a public API.</p>
+      <p>Implemented asynchronous JavaScript (fetch API) to display real-time data on button click.</p>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>Designed and developed a personal portfolio website to showcase skills, projects, and experience.</p>
+      <p>Built using HTML, CSS, and responsive design techniques to ensure compatibility across devices.</p>
+    </div>
+
+    <div class="card">
+      <h3>Calculator</h3>
+      <p>Built a simple calculator web application to perform basic arithmetic operations.</p>
+      <p>Implemented using JavaScript for logic handling and HTML/CSS for user interface design.</p>
+    </div>
+  </div>
+</section>
+
+<section id="internship">
+  <h2>Internship Experience</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Java Intern - Global Quest Technologies</h3>
+      <p>Feb 2025 – Aug 2025 | Bengaluru</p>
+      <p>Developed Java web applications using Servlets, JSP, and Hibernate following MVC architecture</p>
+      <p>Designed and implemented database-driven modules using JDBC and MySQL</p>
+      <p>Built reusable backend components using Object-Oriented Programming (OOP) principles</p>
+    </div>
+    <div class="card">
+      <h3>Web Development Intern - Let’s Grow More</h3>
+      <p>May 2023 | Virtual</p>
+      <p>Developed responsive web applications using HTML5, CSS3, and JavaScript</p>
+      <p>Developed projects like To-Do List, Calculator, Random Joke Generator and Portfolio Website</p>
+      <p>Implemented UI features and client-side validation</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: palurunaveenkumar13@gmail.com</p>
+  <p>Phone: +91 97041 90134</p>
+  <p>LinkedIn: <a class="link" href="https://www.linkedin.com/in/naveenkumar-paluru" target="_blank">linkedin.com/in/naveenkumar-paluru</a></p>
+  <p>GitHub: <a class="link" href="https://github.com/Naveenkumar-13" target="_blank">github.com/Naveenkumar-13</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Naveen Kumar</p>
+</footer>
+
+</body>
+</html>
